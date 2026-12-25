@@ -8,5 +8,6 @@ dist/
 .DS_Store
 Thumbs.db
 
+TFT.exe
 windows.exe
 TFT-linux/

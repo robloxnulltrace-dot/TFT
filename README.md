@@ -32,16 +32,16 @@ pip install -r requirements.txt
 ### Linux
 
 ```bash
-./linux.sh
+./TFT.sh
 ```
 
 Installs deps, installs TFT app menu entry/icon, then launches TFT. TFT auto-patches TF2 Steam launch options.
 
 ### Windows
 
-Double-click `windows.cmd`.
+Download/run `TFT.exe`.
 
-Installs deps, creates Start Menu/Desktop shortcuts, then launches TFT. TFT auto-patches TF2 Steam launch options.
+Runs TFT and auto-patches TF2 Steam launch options. (Source alternative: `windows.cmd`.)
 
 ## TF2 setup (automatic)
 
