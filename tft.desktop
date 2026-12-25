@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=TFT (TF2 Translate)
+Comment=Translate TF2 chat and send it to party chat
+Exec=/bin/bash -lc '"$(dirname "%k")"/run.sh'
+Icon=tft
+Terminal=false
+Categories=Game;Utility;
+StartupNotify=false
