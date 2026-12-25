@@ -27,27 +27,21 @@ Python deps:
 pip install -r requirements.txt
 ```
 
-## Run once (Linux)
+## Run once
+
+### Linux
 
 ```bash
-./install.sh
+./linux.sh
 ```
 
-Then launch **TFT** from your app menu once. It auto-installs Python deps (venv), patches TF2 Steam launch options, watches Steam to reapply them, and starts translating.
-
-You can also run directly:
-
-```bash
-./run.sh
-```
+Installs deps, installs TFT app menu entry/icon, then launches TFT. TFT auto-patches TF2 Steam launch options.
 
 ### Windows
 
-Double-click `install.cmd` once. It creates Start Menu + Desktop shortcuts to TFT.
+Double-click `windows.cmd`.
 
-Then launch **TFT** once. It auto-creates `.venv`/deps, patches TF2 Steam launch options, and auto-starts with TF2 via the injected Steam hook.
-
-You can also run directly with `run.cmd`.
+Installs deps, creates Start Menu/Desktop shortcuts, then launches TFT. TFT auto-patches TF2 Steam launch options.
 
 ## TF2 setup (automatic)
 
